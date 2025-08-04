@@ -1,0 +1,2 @@
+{"menuName":"Takoyaki Basic A (5 pcs)","image":"/takoyaki.jpg","price":"25.00","count":4,"addOns":["No Topping","Spicy Mayo","Cheese"],"combos":["Mix","All Meatball","All Crab Stick"]}
+{"menuName":"Takoyaki Basic A (5 pcs)","image":"/takoyaki.jpg","price":"24.00","count":4,"addOns":["No Topping","Spicy Mayo","Cheese"],"combos":["Mix","All Meatball","All Crab Stick"]}
